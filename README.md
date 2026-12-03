@@ -1,146 +1,184 @@
-Retail Sales Analysis and Customer Segmentation
+# Retail Sales Analysis and Customer Segmentation
 
-Project Overview
+## Project Overview
 
-This project focuses on Retail Sales Analysis and Customer Segmentation using Python. It aims to understand retail transaction data, identify data quality issues, explore sales patterns and prepare meaningful insights through data analysis and visualization techniques.
+This project focuses on Retail Sales Analysis and Customer Segmentation using Python and the UCI Online Retail Dataset.
 
-The project uses the publicly available UCI Online Retail Dataset as its proposed dataset.
+The main objective is to understand retail sales patterns, analyse customer purchasing behaviour, identify valuable customers, and develop a systematic approach for customer segmentation using the RFM (Recency, Frequency, Monetary) model.
 
-Project Objectives
+This project follows the data analytics and machine learning workflow through weekly planning, documentation, and analysis strategies.
 
-- Understand retail transaction data and its structure.
-- Identify missing values, duplicate records and inconsistent data.
-- Plan data cleaning and preprocessing techniques using Python.
-- Explore data distributions, patterns and anomalies.
-- Apply data transformation, normalization and scaling techniques.
-- Develop visualization strategies to communicate analytical insights.
-- Prepare data for further retail sales analysis and customer segmentation.
+## Internship Details
 
-Technologies and Libraries
+- **Internship Domain:** Python Specialist / Data Analytics
+- **Project Title:** Retail Sales Analysis and Customer Segmentation
+- **Dataset:** UCI Online Retail Dataset
+- **Programming Language:** Python
+- **Repository:** Python-Retail-Sales-Analysis
 
-Technology| Purpose
-Python| Data processing and analysis
-Pandas| Data cleaning and manipulation
-NumPy| Numerical operations
-Matplotlib| Data visualization
-Seaborn| Statistical visualization
-Jupyter Notebook| Interactive analysis and documentation
+## Project Objectives
 
-Dataset
+- Understand retail transaction data.
+- Identify data quality issues and plan data cleaning.
+- Explore sales trends and customer purchasing behaviour.
+- Develop meaningful visualisation strategies.
+- Understand machine learning model selection.
+- Plan customer segmentation using RFM analysis.
+- Identify suitable evaluation and validation techniques.
 
-Dataset: UCI Online Retail Dataset
+## Dataset Information
 
-The dataset contains retail transaction details, including:
+**Dataset Name:** Online Retail Dataset
 
-- Invoice Number
-- Product Code
-- Product Description
+**Source:** UCI Machine Learning Repository
+
+The dataset contains transactional records from an online retail business.
+
+Important attributes include:
+
+- InvoiceNo
+- StockCode
+- Description
 - Quantity
-- Invoice Date
-- Unit Price
-- Customer ID
+- InvoiceDate
+- UnitPrice
+- CustomerID
 - Country
 
-Dataset Source:
-"https://archive.ics.uci.edu/dataset/352/online+retail" (https://archive.ics.uci.edu/dataset/352/online+retail)
+The dataset will be used to study sales performance and customer behaviour.
 
-Internship Task Submissions
+## Weekly Tasks and Deliverables
 
-Week 1 – Project Planning and Dataset Scoping
+### Week 1 – Project Planning and Dataset Scoping
 
-Objective: Define the project scope, identify a suitable dataset, establish project objectives and prepare a structured execution plan.
+**Objective:** Establish the project scope, understand the dataset, and define the project objectives.
 
-Activities:
+**Key Activities:**
+- Project introduction and problem identification.
+- Dataset selection and understanding.
+- Identification of important attributes.
+- Definition of project objectives.
+- Planning the data analytics workflow.
+- Identification of expected outcomes.
 
-- Selected the Retail Sales Analysis project.
-- Identified the UCI Online Retail dataset.
-- Reviewed the dataset structure and attributes.
-- Defined project objectives and scope.
-- Prepared the project planning and workflow documentation.
+**Deliverable:**
+`Week1_Project_Planning_Proposal.docx`
 
-Deliverable: Week 1 Project Planning Report.
+### Week 2 – Data Cleaning and Transformation
 
-Week 2 – Data Cleaning and Transformation Documentation
+**Objective:** Develop a systematic plan for preparing raw retail transaction data for analysis.
 
-Objective: Prepare a detailed strategy for cleaning and transforming retail transaction data using Python.
+**Key Activities:**
+- Identification of missing values.
+- Handling duplicate records.
+- Detecting invalid and inconsistent values.
+- Outlier identification and treatment.
+- Data normalization and scaling.
+- Feature engineering.
+- Planning data transformation using Python libraries.
 
-Activities:
+**Deliverable:**
+`Week2_Complete_Data_Cleaning_Transformation_Plan.docx`
 
-- Planned missing-value identification and handling.
-- Documented duplicate detection and removal techniques.
-- Identified methods for handling inconsistent and erroneous data.
-- Explained outlier detection and treatment.
-- Discussed normalization and scaling techniques.
-- Planned feature engineering strategies.
-- Included pseudocode and a proposed cleaning workflow.
-- Defined validation procedures and potential challenges.
+### Week 3 – Exploratory Data Analysis and Visualization Strategy
 
-Deliverable: Week 2 Data Cleaning and Transformation Plan.
+**Objective:** Plan an exploratory data analysis process to understand sales patterns and customer behaviour.
 
-Week 3 – Exploratory Data Analysis and Visualization Strategy
+**Key Activities:**
+- Understanding dataset distributions.
+- Analysing sales trends.
+- Studying customer purchasing behaviour.
+- Identifying important business patterns.
+- Planning visualizations using Python.
+- Selecting suitable charts and graphs.
+- Defining expected insights from EDA.
 
-Objective: Develop a structured EDA strategy to explore retail transaction data, identify patterns and anomalies, and communicate insights through visualizations.
+**Deliverable:**
+`Week3_EDA_and_Visualization_Strategy.docx`
 
-Activities:
+### Week 4 – Machine Learning Model Selection and Evaluation
 
-- Defined EDA objectives and analytical questions.
-- Planned data preparation before visualization.
-- Selected histograms, box plots, bar charts, line charts and scatter plots.
-- Explored the use of correlation heatmaps and count plots.
-- Explained the roles of Pandas, NumPy, Matplotlib and Seaborn.
-- Prepared a step-by-step EDA workflow.
-- Documented visualization interpretation and reporting methods.
-- Identified potential challenges and preventive solutions.
+**Objective:** Develop a systematic plan for selecting suitable machine learning models and evaluating their performance for customer segmentation.
 
-Deliverable: Week 3 EDA and Visualization Strategy Report.
+**Key Activities:**
+- Understanding supervised and unsupervised learning.
+- Comparing machine learning algorithms.
+- Planning RFM feature engineering.
+- Selecting K-Means as the proposed baseline clustering model.
+- Comparing K-Means, Agglomerative Clustering, and DBSCAN.
+- Understanding clustering evaluation metrics.
+- Planning testing, validation, and cross-validation.
+- Exploring hyperparameter tuning.
+- Identifying suitable Python libraries.
+- Preparing a model selection and evaluation workflow.
 
-Project Workflow
+**Proposed Approach:**
+- Primary technique: RFM-based customer segmentation.
+- Baseline algorithm: K-Means Clustering.
+- Comparison algorithms: Agglomerative Clustering and DBSCAN.
 
-1. Project planning and dataset selection.
-2. Dataset understanding and quality assessment.
-3. Data cleaning and transformation strategy.
-4. Exploratory data analysis planning.
-5. Visualization strategy and insight interpretation.
-6. Data validation and preparation for further analysis.
-7. Customer segmentation and business insight development.
+**Deliverable:**
+`Week4_ML_Model_Selection_and_Evaluation_Plan.docx`
 
-Uploaded Reports
+## Tools and Technologies
 
-The following Word documents are available in this repository:
+| Tool / Technology | Purpose |
+|---|---|
+| Python | Data analysis and machine learning |
+| Pandas | Data manipulation |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine learning and evaluation |
+| Jupyter Notebook | Data analysis environment |
+| Microsoft Word | Documentation and reporting |
+| GitHub | Project documentation and version control |
 
-Week| Report
-Week 1| "Week1_Project_Planning_Report.docx"
-Week 2| "Week2_Complete_Data_Cleaning_Transformation_Plan.docx"
-Week 3| "Week3_EDA_and_Visualization_Strategy.docx"
+## Project Workflow
 
-Learning Outcomes
+1. Project Planning and Dataset Scoping
+2. Data Cleaning and Transformation
+3. Exploratory Data Analysis
+4. Data Visualization Strategy
+5. RFM Feature Engineering
+6. Machine Learning Model Selection
+7. Model Evaluation and Validation
+8. Customer Segmentation Planning
 
-Through this project, I aim to strengthen my understanding of:
+## Expected Outcomes
 
-- Python-based data preprocessing.
-- Data quality assessment and cleaning.
-- Missing-value and duplicate handling.
-- Outlier detection and treatment.
-- Data transformation and normalization.
-- Exploratory Data Analysis.
-- Python-based data visualization.
-- Feature engineering and customer analysis.
-- Technical documentation and reproducible workflows.
+- Better understanding of retail transaction data.
+- A structured data cleaning and transformation strategy.
+- Identification of customer purchasing patterns.
+- A planned exploratory data analysis workflow.
+- Understanding of RFM-based customer segmentation.
+- Selection of suitable machine learning algorithms.
+- A systematic model evaluation and validation strategy.
 
-Project Status
+## Project Status
 
-Completed Documentation:
+| Week | Task | Status |
+|---|---|---|
+| Week 1 | Project Planning and Dataset Scoping | Completed |
+| Week 2 | Data Cleaning and Transformation | Completed |
+| Week 3 | Exploratory Data Analysis and Visualization Strategy | Completed |
+| Week 4 | Machine Learning Model Selection and Evaluation | Completed |
 
-- Week 1 – Project Planning and Dataset Scoping.
-- Week 2 – Data Cleaning and Transformation Documentation.
-- Week 3 – Exploratory Data Analysis and Visualization Strategy.
+**Current Progress:** Documentation and planning tasks for Weeks 1–4 completed.
 
-Current Stage: EDA and visualization planning completed. Further implementation and analysis activities will be added as the project progresses.
+*Note: The weekly deliverables document the proposed methodology and workflow. They do not claim that machine learning models have been implemented or trained.*
 
-Note: The Week 1–3 submissions are planning and documentation deliverables. The proposed cleaning, visualization and analysis procedures should not be considered completed implementation unless the corresponding code and outputs are added.
+## Repository Structure
 
-Author
-
-Karnika P
-
-GitHub: "https://github.com/karnikaperiyasamy" (https://github.com/karnikaperiyasamy)
+```text
+Python-Retail-Sales-Analysis/
+│
+├── README.md
+│
+├── Week1_Project_Planning_Proposal.docx
+│
+├── Week2_Complete_Data_Cleaning_Transformation_Plan.docx
+│
+├── Week3_EDA_and_Visualization_Strategy.docx
+│
+└── Week4_ML_Model_Selection_and_Evaluation_Plan.docx
